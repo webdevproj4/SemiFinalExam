@@ -11,18 +11,191 @@ const products = {
         reviews: 87,
 
         images: [
-            "bleach/ichigo.jpg",
-            "bleach/ichigo.jpg",
-            "bleach/ichigo.jpg",
-            "bleach/ichigo.jpg"
+            "bleach/ichigo1.jpg",
+            "bleach/ichigo2.jpg",
+            "bleach/ichigo3.jpg",
+            "bleach/ichigo1.jpg"
+        ]
+    },
+
+    // SAILOR MOON
+    moon: {
+        name: "Sailor Moon",
+        description: "Moon Glow Studio Sailor Moon Resin Model Tsukino Usagi Statue 35cmH RARE",
+        price: 1500,
+        oldPrice: 1800,
+        discount: 17,
+        rating: 5.0,
+        reviews: 87,
+
+        images: [
+            "sailor moon/moon1.jpg",
+            "sailor moon/moon2.jpg",
+            "sailor moon/moon3.jpg",
+            "sailor moon/moon1.jpg"
+        ]
+    },
+
+    mercury: {
+        name: "Sailor Mercury",
+        description: "Anime Sailor Moon Crystal Sailor Mercury Mizuno Ami PVC Action Figure Statue Collectible Model Game Toys Doll Girl Gifts 17cm",
+        price: 1500,
+        oldPrice: 1800,
+        discount: 17,
+        rating: 5.0,
+        reviews: 87,
+
+        images: [
+            "sailor moon/mercury1.jpg",
+            "sailor moon/mercury2.jpg",
+            "sailor moon/mercury3.jpg",
+            "sailor moon/mercury1.jpg"
+        ]
+    },
+
+    bandai: {
+        name: "Bandai Tamashii",
+        description: "29cm Sailor Mars Figure Sailor Moon Bandai Tamashii Nations Japan Toys",
+        price: 1500,
+        oldPrice: 1800,
+        discount: 17,
+        rating: 5.0,
+        reviews: 87,
+
+        images: [
+            "sailor moon/bandai1.jpg",
+            "sailor moon/bandai2.jpg",
+            "sailor moon/bandai3.jpg",
+            "sailor moon/bandai1.jpg"
+        ]
+    },
+
+    // JUJUTSU KAISEN
+    itadori: {
+        name: "Yuji Itadori",
+        description: "Jujutsu Kaisen Anime Figurine",
+        price: 1500,
+        oldPrice: 1800,
+        discount: 17,
+        rating: 5.0,
+        reviews: 87,
+
+        images: [
+            "jujutsu/itadori.jpg",
+            "jujutsu/itadori.jpg",
+            "jujutsu/itadori.jpg",
+            "jujutsu/itadori.jpg"
+        ]
+    },
+
+    gojo: {
+        name: "Gojo Satoru",
+        description: "10cm Anime jujutsukaisen Satoru Gojo Action Figure Desktop Decorations PVC Model Toys Collection Doll Gift Japanese Dolls Decorations",
+        price: 1500,
+        oldPrice: 1800,
+        discount: 17,
+        rating: 5.0,
+        reviews: 87,
+
+        images: [
+            "jjk/gojo1.jpg",
+            "jjk/gojo2.jpg",
+            "jjk/gojo3.jpg",
+            "jjk/gojo1.jpg"
+        ]
+    },
+
+    okkotsu: {
+        name: "Okkotsu Yuta",
+        description: "21cm/8.27in Anime Jujutsu Kaisen Figure Okkotsu Yuta Action Figures Pvc Statue Desktop Ornamen Collection Model Toys Gifts",
+        price: 1500,
+        oldPrice: 1800,
+        discount: 17,
+        rating: 5.0,
+        reviews: 87,
+
+        images: [
+            "jjk/okkotsu1.jpg",
+            "jjk/okkotsu2.jpg",
+            "jjk/okkotsu3.jpg",
+            "jjk/okkotsu1.jpg"
+        ]
+    },
+
+    sukuna: {
+        name: "Sukuna Ryomen",
+        description: "30cm Anime Jujutsu Kaisen Figure Ryomen Sukuna Action Figures Pvc Statue Desktop Ornamen Collection Model Toys Gifts",
+        price: 1500,
+        oldPrice: 1800,
+        discount: 17,
+        rating: 5.0,
+        reviews: 87,
+
+        images: [
+            "jjk/sukuna1.jpg",
+            "jjk/sukuna2.jpg",
+            "jjk/sukuna3.jpg",
+            "jjk/sukuna1.jpg"
+        ]
+    },
+
+    // DEMON SLAYER
+    demonslayer1: {
+        name: "Ichigo Kurosaki",
+        description: "Bleach Anime Figurine",
+        price: 1500,
+        oldPrice: 1800,
+        discount: 17,
+        rating: 5.0,
+        reviews: 87,
+
+        images: [
+            "demon slayer/tanjiro.jpg",
+            "demon slayer/tanjiro.jpg",
+            "demon slayer/tanjiro.jpg",
+            "demon slayer/tanjiro.jpg"
+        ]
+    },
+
+     nezuko: {
+        name: "Nezuko Kamado",
+        description: "16cm/6.29in Anime Demon Slayer Figure Kamado Nezuko Action Figures Pvc Statue Desktop Ornamen Collection Model Toys Gifts",
+        price: 1500,
+        oldPrice: 1800,
+        discount: 17,
+        rating: 5.0,
+        reviews: 87,
+
+        images: [
+            "demon slayer/nezuko1.jpg",
+            "demon slayer/nezuko2.jpg",
+            "demon slayer/nezuko3.jpg",
+            "demon slayer/nezuko1.jpg"
+        ]
+    },
+
+    kyojuro: {
+        name: "Kyojuro Rengoku",
+        description: "18cm Anime Demon Slayer Figure Rengoku Kyoujurou Action Figures Pvc Statue Desktop Ornamen Collection Model Toys Gifts",
+        price: 1500,
+        oldPrice: 1800,
+        discount: 17,
+        rating: 5.0,
+        reviews: 87,
+
+        images: [
+            "demon slayer/kyojuro1.jpg",
+            "demon slayer/kyojuro2.jpg",
+            "demon slayer/kyojuro3.jpg",
+            "demon slayer/kyojuro1.jpg"
         ]
     },
 
 
     // GOKU
-    goku1: {
+    goku: {
         name: "Goku",
-        description: "DBZ Anime Figurine",
+        description: "32cm 12.5 inch Anime Dragon Ball Goku Action Figures Pvc Statue Desktop Ornamen Collection Statue Model Decoration Toys Gifts",
         price: 1500,
         oldPrice: 1800,
         discount: 17,
@@ -30,16 +203,16 @@ const products = {
         reviews: 87,
 
         images: [
-            "dragon ball/goku.jpg",
-            "dragon ball/dbz-bg.jpg",
-            "dragon ball/ichigo3.jpg",
-            "dragon ball/ichigo4.jpg"
+            "dragon ball/goku1.jpg",
+            "dragon ball/goku2.jpg",
+            "dragon ball/goku3.jpg",
+            "dragon ball/goku1.jpg"
         ]
     },
 
-    goku2: {
-        name: "Goku",
-        description: "DBZ Anime Figurine",
+    vegetto: {
+        name: "Vegetto",
+        description: "38cm/14.96in Anime Dragon Ball Figure Vegetto Action Figures Pvc Statue Desktop Ornamen Collection Model Toys Gifts",
         price: 1500,
         oldPrice: 1800,
         discount: 17,
@@ -47,15 +220,15 @@ const products = {
         reviews: 87,
 
         images: [
-            "dragon ball/goku.jpg",
-            "dragon ball/dbz-bg.jpg",
-            "dragon ball/ichigo3.jpg",
-            "dragon ball/ichigo4.jpg"
+            "dragon ball/vegetto1.jpg",
+            "dragon ball/vegetto2.jpg",
+            "dragon ball/vegetto3.jpg",
+            "dragon ball/vegetto1.jpg"
         ]
     },
 
-    goku3: {
-        name: "Goku",
+    vegeta: {
+        name: "Vegeta",
         description: "DBZ Anime Figurine",
         price: 1500,
         oldPrice: 1800,
@@ -64,10 +237,10 @@ const products = {
         reviews: 87,
 
         images: [
-            "dragon ball/goku.jpg",
-            "dragon ball/dbz-bg.jpg",
-            "dragon ball/ichigo3.jpg",
-            "dragon ball/ichigo4.jpg"
+            "dragon ball/vegeta1.jpg",
+            "dragon ball/vegeta2.jpg",
+            "dragon ball/vegeta3.jpg",
+            "dragon ball/vegeta1.jpg"
         ]
     },
 
@@ -158,9 +331,9 @@ const products = {
 
 
     // ONE PIECE
-    onepiece1: {
+    luffy: {
         name: "Monkey D. Luffy",
-        description: "One Piece Anime Figurine",
+        description: "24cm 9.4 inch Anime Monkey D Luffy Action Figures Pvc Statue Desktop Ornamen Collection Statue Model Decoration Room Toys Gifts",
         price: 1200,
         oldPrice: 1500,
         discount: 20,
@@ -168,16 +341,16 @@ const products = {
         reviews: 100,
 
         images: [
+            "one piece/luffy1.jpg",
             "one piece/luffy2.jpg",
-            "one piece/luffy2.jpg",
-            "one piece/sanji.jpg",
-            "one piece/nico.jpg"
+            "one piece/luffy3.jpg",
+            "one piece/luffy1.jpg"
         ]
     },
 
-    onepiece2: {
-        name: "Monkey D. Luffy",
-        description: "One Piece Anime Figurine",
+    zoro: {
+        name: "Roronoa Zoro",
+        description: "22cm One Piece Zoro Anime Figure Three Heads Six Arms Nine Blades Flow Shura Roronoa Zoro Gk Model Toy PVC Action Figure Statue",
         price: 1200,
         oldPrice: 1500,
         discount: 20,
@@ -185,16 +358,16 @@ const products = {
         reviews: 100,
 
         images: [
-            "one piece/chopper.jpg",
-            "one piece/luffy2.jpg",
-            "one piece/sanji.jpg",
-            "one piece/nico.jpg"
+            "one piece/zoro1.jpg",
+            "one piece/zoro2.jpg",
+            "one piece/zoro3.jpg",
+            "one piece/zoro1.jpg"
         ]
     },
 
-    onepiece3: {
-        name: "Monkey D. Luffy",
-        description: "One Piece Anime Figurine",
+    sanji: {
+        name: "Sanji Vinsmoke",
+        description: "30CM One Piece Anime Figure Sanji GK Statue Action Figures Collection Model Toys For Children Gifts",
         price: 1200,
         oldPrice: 1500,
         discount: 20,
@@ -202,16 +375,16 @@ const products = {
         reviews: 100,
 
         images: [
-            "one piece/franky.jpg",
-            "one piece/luffy2.jpg",
-            "one piece/sanji.jpg",
-            "one piece/nico.jpg"
+            "one piece/sanji1.jpg",
+            "one piece/sanji2.jpg",
+            "one piece/sanji3.jpg",
+            "one piece/sanji1.jpg"
         ]
     },
 
-    onepiece4: {
-        name: "Monkey D. Luffy",
-        description: "One Piece Anime Figurine",
+    brook: {
+        name: "Brook",
+        description: "33cm Anime ONE PIECE Figure Brook Action Figures Pvc Burukku Statue Desktop Ornamen Collection Model Toys Gifts",
         price: 1200,
         oldPrice: 1500,
         discount: 20,
@@ -219,16 +392,16 @@ const products = {
         reviews: 100,
 
         images: [
-            "one piece/jinbei.jpg",
-            "one piece/luffy2.jpg",
-            "one piece/sanji.jpg",
-            "one piece/nico.jpg"
+            "one piece/brook1.jpg",
+            "one piece/brook2.jpg",
+            "one piece/brook3.jpg",
+            "one piece/brook1.jpg"
         ]
     },
 
-    onepiece5: {
-        name: "Monkey D. Luffy",
-        description: "One Piece Anime Figurine",
+    nami: {
+        name: "Nami",
+        description: "Nami Figure, One Piece, Anime Figure, Anime Merchandise, Anime Merch Gift for Friends Birthday, Anime Character Statue Ornament, Desktop Decoration, Collectible Figurine, Holiday Gift, Small Gift, Collectible Item, 26 cm",
         price: 1200,
         oldPrice: 1500,
         discount: 20,
@@ -236,16 +409,16 @@ const products = {
         reviews: 100,
 
         images: [
-            "one piece/nami.jpg",
-            "one piece/luffy2.jpg",
-            "one piece/sanji.jpg",
-            "one piece/nico.jpg"
+            "one piece/nami1.jpg",
+            "one piece/nami2.jpg",
+            "one piece/nami3.jpg",
+            "one piece/nami1.jpg"
         ]
     },
 
-    onepiece6: {
-        name: "Monkey D. Luffy",
-        description: "One Piece Anime Figurine",
+    usopp: {
+        name: "Usopp",
+        description: "In Stock 25cm One Piece Action Figure Usopp Two Years Later Collectible Doll One Piece Usopp Figures Model Toy Gift For Fans",
         price: 1200,
         oldPrice: 1500,
         discount: 20,
@@ -253,10 +426,10 @@ const products = {
         reviews: 100,
 
         images: [
-            "one piece/nico.jpg",
-            "one piece/luffy2.jpg",
-            "one piece/sanji.jpg",
-            "one piece/nico.jpg"
+            "one piece/usopp1.jpg",
+            "one piece/usopp2.jpg",
+            "one piece/usopp3.jpg",
+            "one piece/usopp1.jpg"
         ]
     },
 
@@ -295,54 +468,54 @@ const products = {
     },
 
     // NARUTO
-    naruto1: {
+    naruto: {
         name: "Naruto Uzumaki",
-        description: "Naruto Anime Figurine",
-        price: 999,
-        oldPrice: 1200,
+        description: "Naruto Uzumaki Save The Scene Fourth Great Ninja War Action Figure Anime Naruto Shippuden Statue Model Collection Gift 30cm",
+        price: 1500,
+        oldPrice: 1800,
         discount: 17,
-        rating: 4.9,
-        reviews: 75,
+        rating: 5.0,
+        reviews: 87,
 
         images: [
-            "naruto/naruto.jpg",
+            "naruto/naruto1.jpg",
             "naruto/naruto2.jpg",
-            "naruto/naruto3.jpg",
-            "naruto/naruto4.jpg"
+            "naruto/naruto1.jpg",
+            "naruto/naruto2.jpg"
         ]
     },
 
-    naruto2: {
-        name: "Naruto Uzumaki",
-        description: "Naruto Anime Figurine",
-        price: 999,
-        oldPrice: 1200,
+    sasuke: {
+        name: "Sasuke Uchiha",
+        description: "28cm Naruto Anime Action Figures GK Uchiha Sasuke Figures PVC Collection Model Peripheral Toys Desktop Decoration Toy Kids Gifts",
+        price: 1500,
+        oldPrice: 1800,
         discount: 17,
-        rating: 4.9,
-        reviews: 75,
+        rating: 5.0,
+        reviews: 87,
 
         images: [
-            "naruto/naruto.jpg",
-            "naruto/naruto2.jpg",
-            "naruto/naruto3.jpg",
-            "naruto/naruto4.jpg"
+            "naruto/sasuke1.jpg",
+            "naruto/sasuke2.jpg",
+            "naruto/sasuke3.jpg",
+            "naruto/sasuke1.jpg"
         ]
     },
 
-    naruto3: {
-        name: "Naruto Uzumaki",
-        description: "Naruto Anime Figurine",
-        price: 999,
-        oldPrice: 1200,
+    madara: {
+        name: "Madara Uchiha",
+        description: "28cm Naruto Anime Action Figures GK Uchiha Madara Figures PVC Collection Model Peripheral Toys Desktop Decoration Toy Kids Gifts",
+        price: 1500,
+        oldPrice: 1800,
         discount: 17,
-        rating: 4.9,
-        reviews: 75,
+        rating: 5.0,
+        reviews: 87,
 
         images: [
-            "naruto/naruto.jpg",
-            "naruto/naruto2.jpg",
-            "naruto/naruto3.jpg",
-            "naruto/naruto4.jpg"
+            "naruto/madara1.jpg",
+            "naruto/madara2.jpg",
+            "naruto/madara3.jpg",
+            "naruto/madara1.jpg"
         ]
     },
 
